@@ -1,0 +1,11 @@
+/* Reports Styles */
+.reports-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:var(--space-lg); flex-wrap:wrap; gap:var(--space-md); }
+.reports-filters { display:flex; align-items:center; gap:var(--space-md); margin-bottom:var(--space-lg); flex-wrap:wrap; }
+.report-type-tabs { display:flex; gap:var(--space-xs); margin-bottom:var(--space-lg); overflow-x:auto; padding-bottom:var(--space-xs); }
+.report-summary { display:grid; grid-template-columns:repeat(4,1fr); gap:var(--space-md); margin-bottom:var(--space-lg); }
+.report-table-container { background:var(--glass-bg); backdrop-filter:blur(var(--glass-blur)); border:1px solid var(--glass-border); border-radius:var(--radius-lg); overflow:hidden; }
+.report-table-scroll { overflow:auto; max-height:calc(100vh - 380px); }
+.report-chart { background:var(--glass-bg); border:1px solid var(--glass-border); border-radius:var(--radius-lg); padding:var(--space-lg); margin-bottom:var(--space-lg); }
+.report-chart canvas { width:100%!important; height:300px!important; }
+@media print { body { background:white!important; color:black!important; } .sidebar,.no-print { display:none!important; } .main-content { margin:0; padding:0; } .page-container { padding:20px; } .card,.stat-card,.chart-card,.report-table-container { background:white!important; border:1px solid #ddd!important; box-shadow:none!important; backdrop-filter:none!important; } .data-table thead th { background:#f5f5f5!important; color:#333!important; } }
+@media (max-width:1000px) { .report-summary { grid-template-columns:repeat(2,1fr); } }
